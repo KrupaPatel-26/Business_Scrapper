@@ -1,0 +1,236 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa; /* Light grey background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ensures content is centered properly */
+    position: relative;
+}
+
+/* Background Image with 30px Spacing from Edges */
+body::before {
+    content: "";
+    position: absolute;
+    top: 30px; /* 30px margin from the top */
+    left: 40px; /* 30px margin from the left */
+    right: 40px; /* 30px margin from the right */
+    bottom: 30px; /* 30px margin from the bottom */
+    background-image: url('background.png'); /* Background image */
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px; /* Slight rounded corners for better visuals */
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3); /* Shadow effect on background */
+    z-index: -1; /* Send background behind content */
+}
+/* Header Styles */
+header {
+    display: flex; /* Use flexbox to align items */
+    justify-content: space-between; /* Space between heading and nav */
+    align-items: center; /* Center items vertically */
+    padding: 20px; /* Padding around the header */
+    background-color:none;
+    box-shadow: 20px #495057;
+    color: white; /* White text color */
+
+}
+
+h1 {
+    flex-grow: 1; /* Allow h1 to take available space */
+    text-align: center; /* Center the heading text */
+    margin-bottom: 40px; /* Remove margin */
+    margin-left:0;
+    background: linear-gradient(to right, #275e9c, #dd5018);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 48px; /* Adjust size as needed */
+    font-weight: bold;    font-size: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+/* Navigation Styles */
+ul {
+    list-style: none;
+    padding: 0;
+    
+}
+
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    text-decoration: none;
+    background: linear-gradient(to right, #2a6bb6, #eeab90);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 27px;
+    padding: 10px;
+    margin:7px
+}
+
+ul li a:hover {
+    color: #007bff;
+}
+
+
+/* Container for the main content */
+.container {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+
+}
+
+/* Form Styles */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 65px; /* Space below form groups */
+    text-align: left;
+    color:#ced4da;
+    align-self: left;
+    padding:20px;
+    gap: 10px;
+    margin-left:86px
+}
+
+input[type="text"]
+ {
+    padding: 10px; /* Padding inside input fields */
+    border: 1px solid #84909b; /* Light grey border */
+    font-size: 16px; /* Font size for input text */
+    color: #495057; /* Dark grey color for input text */
+    text-align: left;
+    width: 380px; /* Adjust width as needed */
+    border-radius: 5px;
+}
+
+input[type="number"]{
+    padding: 10px; /* Padding inside input fields */
+    border: 1px solid #717f8d; /* Light grey border */
+    font-size: 16px; /* Font size for input text */
+    color: #495057; /* Dark grey color for input text */
+    text-align: center;
+    width: 120px; /* Adjust width as needed */
+    border-radius: 5px;
+}
+
+/* Button Styles */
+button {
+    padding: 10px; /* Internal padding for the button */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Rounded corners */
+    background: linear-gradient(to right, #f74914, #f07008);
+    
+    color: white; /* White text */
+    font-size: 16px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+    align-self: left; 
+    max-width: fit-content;
+}
+
+/* Placeholder Text Styles */
+input::placeholder {
+    color: rgba(73, 80, 87, 0.5); /* Low opacity grey for placeholder text */
+    opacity: 1; /* Ensures visibility across browsers */
+}
+
+
+/* Form Styles */
+form {
+    display: flex; /* Use flexbox layout */
+    flex-direction: column; /* Arrange children in a column */
+    align-items: center; /* Center items horizontally */
+    margin-top: 20px; /* Space above the form */
+    
+}
+
+button:hover {
+    background-color: #fa801c; /* Darker blue on hover */
+}
+
+
+label {
+    margin:15px;
+    margin-bottom: 5px; /* Space below the label */
+    color: #2274c7; /* Dark grey color for label text */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 16x;
+}
+
+/* Ensure the body fills the screen and has a background image */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* Navigation container */
+nav {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    margin-left:30px
+}
+
+/* Files icon and label in top-right */
+.files {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+/* Styling for the icon */
+.files i {
+    font-size: 32px;
+    color: #2274c7;
+    margin-top:20px
+}
+
+/* Styling for the label */
+.files label {
+    font-size: 17px;
+    background: linear-gradient(to right, #2463ac, #f07008);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top:20px
+}
+
+nav::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #2274c7;
+    margin-top: 5px;
+    background: linear-gradient(to right, #37516e, #fae5d4);
+    border-radius: 5px; /* Curved edges */
+    margin-top: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Slight animation when hovered */
+nav:hover::after {
+    width: 140%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+span{
+    background: linear-gradient(to right, #2463ac, #f07008);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

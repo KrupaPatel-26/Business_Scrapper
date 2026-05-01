@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Maps Scraper</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+<div class="whole">
+    <header>
+        
+        <nav>
+            <div class="files">
+                <ul>
+                    <li>
+                        <a href="/files">
+                            <i class="fas fa-file-alt"></i>
+                        </a>
+                    </li>
+                </ul><label>Find Your Files Here</label>
+                
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+       
+        <form action="/scrape" method="POST">
+            <div class="form-group">
+                <h1>Extract Business Details</h1>
+                <span>Get Started by Entering your Search Term and required number of items to be searched and click on Search Button.</span>
+                <span>Your File with all the business details will be ready for download after auto fetching the data.</span>
+                <span>You can then download your excel or csv file for further use.</span><br>
+                <input type="text" id="search_term" name="search_term" placeholder="What are you looking for ?" required>
+            
+                <input type="number" id="total_searches" name="total_searches" placeholder="Total Count" required>
+                <button type="submit" class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            
+            
+        </form>
+    </div>
+</div>
+</body>
+</html>
